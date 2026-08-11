@@ -29,6 +29,12 @@ Next.js + TypeScript.
 - Blog
 - Contact
 
+## Repo Layout
+
+- `index.html`, `style.css`, `script.js` — single-page portfolio site (baseline carried over from the HTML final project)
+- `html_finalprojimages/` — icon assets (skill badges and UI icons)
+- `docs/site-plan.md` — site plan
+
 ## Status
 
-Early scaffold — site build in progress. See [docs/site-plan.md](docs/site-plan.md) for the plan.
+Static single-page baseline is in place — open `index.html` in a browser to view it. Migration to Next.js + TypeScript is planned; see [docs/site-plan.md](docs/site-plan.md).
