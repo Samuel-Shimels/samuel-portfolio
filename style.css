@@ -106,8 +106,10 @@ h2 {
 }
 
 .profile_image {
-  width: 550px;
-  height: fit-content;
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%;
   vertical-align: middle;
   margin: 5px;
 }
