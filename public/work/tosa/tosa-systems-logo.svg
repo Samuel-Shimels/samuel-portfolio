@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 580" fill="none" role="img" aria-label="Tosa SMB Systems">
+  <title>Tosa SMB Systems logo</title>
+  <defs>
+    <clipPath id="tosaWordmark">
+      <rect width="1024" height="430"/>
+    </clipPath>
+  </defs>
+  <image href="source/tosa-systems-logo-light.png" width="1024" height="682" clip-path="url(#tosaWordmark)" preserveAspectRatio="xMidYMin meet"/>
+  <line x1="212" y1="460" x2="812" y2="460" stroke="#D8D8D8" stroke-width="1.5"/>
+  <text
+    x="512"
+    y="528"
+    text-anchor="middle"
+    font-family="Segoe UI, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif"
+    font-size="30"
+    font-weight="500"
+    letter-spacing="0.28em"
+  >
+    <tspan fill="#22A558" font-weight="600" letter-spacing="0.18em">SMB</tspan>
+    <tspan fill="#888888" dx="8">SYSTEMS</tspan>
+  </text>
+</svg>
